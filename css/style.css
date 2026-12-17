@@ -520,3 +520,7 @@ ul { list-style: none; }
 
 /* 어떤 요소가 넘쳐도 페이지 전체에 가로 스크롤이 생기지 않게 */
 html, body { overflow-x: clip; }
+
+/* 스크롤은 그대로 되고, 오른쪽 스크롤바만 안 보이게 */
+html, body { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; height: 0; }
