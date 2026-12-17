@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyun Kim Portfolio</title>
+  <meta name="description" content="김현 포트폴리오 — Web, Product Detail Page, Package, Editorial Design">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+  <header class="site-header is-transparent is-home">
+    <a class="logo" href="index.html">PORTFOLIO</a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <a href="projects.html">PROJECTS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <main class="home-stage-wrap">
+    <h1 class="sr-only">Hyun Kim Portfolio</h1>
+    <div class="home-stage" id="stage">
+      <!-- 고정 이미지 (반응 없음) -->
+      <div class="layer l-splash"><img src="assets/img/main/paint-splash.png" width="1706" height="657" alt="" fetchpriority="high"></div>
+
+      <!-- 마우스 반응 이미지 : data-depth = 패럴랙스 깊이, data-mass = 무게(클수록 덜 흔들림) -->
+      <div class="layer l-palette is-wiggle" data-depth="18" data-mass="1.2"><img src="assets/img/main/palette.png" width="290" height="239" alt=""></div>
+      <div class="layer l-brush1 is-wiggle"  data-depth="24" data-mass="0.8"><img src="assets/img/main/brush-01.png" width="253" height="86" alt=""></div>
+      <div class="layer l-tube2 is-wiggle"   data-depth="20" data-mass="1"><img src="assets/img/main/paint-tube-02.png" width="146" height="197" alt=""></div>
+      <div class="layer l-tube1 is-wiggle"   data-depth="16" data-mass="1"><img src="assets/img/main/paint-tube-01.png" width="197" height="175" alt=""></div>
+      <div class="layer l-cap is-wiggle"     data-depth="28" data-mass="0.6"><img src="assets/img/main/paint-cap.png" width="68" height="63" alt=""></div>
+      <div class="layer l-brush2 is-wiggle"  data-depth="22" data-mass="0.8"><img src="assets/img/main/brush-02.png" width="219" height="159" alt=""></div>
+      <div class="layer l-title is-wiggle"   data-depth="8"  data-mass="3">
+        <img src="assets/img/main/main-title.png" width="1107" height="391" alt="Hyun Kim Portfolio">
+        <a class="home-enter" href="projects.html" aria-label="프로젝트 보러가기"></a>
+      </div>
+    </div>
+    <a class="home-hint" href="projects.html">CLICK TO VIEW PROJECTS</a>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
