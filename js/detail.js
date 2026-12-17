@@ -43,8 +43,12 @@
 
   var kicker = p.kicker || p.sub || '';
   var head = '<section class="container detail-head">' +
-    '<a class="back-btn fade-up" href="' + listHref + '" id="backBtn">' +
-      '<img class="back-ico" src="assets/icon/arrow-left-circle.svg" width="42" height="42" alt="">' + PF.esc(cat.label) + '</a>' +
+    '<div class="detail-top fade-up">' +
+      '<a class="back-btn" href="' + listHref + '" id="backBtn">' +
+        '<img class="back-ico" src="assets/icon/arrow-left-circle.svg" width="42" height="42" alt="">' + PF.esc(cat.label) + '</a>' +
+      // 모바일에서만 보이는 프로젝트 번호 (뒤로가기 줄 오른쪽)
+      '<span class="detail-no">Project ' + PF.pad2(no) + ' / ' + PF.pad2(total) + '</span>' +
+    '</div>' +
     (kicker ? '<p class="detail-kicker fade-up d1">' + PF.esc(kicker) + '</p>' : '') +
     '<h1 class="detail-title fade-up d1">' + PF.esc(p.title) + '</h1>' +
     '<div class="detail-row fade-up d2"><div>' +
