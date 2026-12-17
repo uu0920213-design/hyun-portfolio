@@ -247,7 +247,10 @@ ul { list-style: none; }
 /* ---------------- Detail ---------------- */
 .detail-head { padding-top: clamp(36px, 4vw, 76px); padding-bottom: clamp(48px, 4.6vw, 88px); }
 .detail-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.detail-no { display: none; color: #a6a8ab; font-size: 11.5px; font-weight: 600; letter-spacing: .06em; white-space: nowrap; }  /* 헤더 ABOUT·CONTACT와 같은 크기·색 */
+/* 프로젝트 번호 : 뒤로가기 줄 오른쪽에 작고 연하게 (PC·모바일 공통) */
+.detail-no { color: #a6a8ab; font-size: 15px; font-weight: 500; letter-spacing: .02em; white-space: nowrap; }
+.detail-side .pill { display: none; }
+.detail-side:not(:has(.btn-website)) { display: none; }
 .back-btn {
   display: inline-flex; align-items: center; gap: 10px;
   font-size: 17px; font-weight: 600; color: var(--accent);
@@ -461,9 +464,7 @@ ul { list-style: none; }
   .btn-website { height: 54px; padding: 0 24px; font-size: 16px; }
   .pill { height: 38px; font-size: 14px; }
   /* 모바일 : 번호는 뒤로가기 줄 오른쪽 글자로, 아래쪽 알약 표시는 숨김 */
-  .detail-no { display: block; }
-  .detail-side .pill { display: none; }
-  .detail-side:not(:has(.btn-website)) { display: none; }
+  .detail-no { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; }  /* 헤더 ABOUT·CONTACT와 같은 크기·색 */
   .back-btn { font-size: 15px; }
   .back-btn .back-ico { width: 36px; height: 36px; }
   .detail-nav { grid-template-columns: 1fr 1fr; }
